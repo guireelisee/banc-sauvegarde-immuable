@@ -9,7 +9,7 @@ from commun import configurer_alias_admin, mc
 
 BUCKET_STANDARD = "sauvegarde-standard"
 BUCKET_IMMUABLE = "sauvegarde-immuable"
-RETENTION_JOURS = 15
+RETENTION_JOURS = 1
 
 
 def creer_buckets():

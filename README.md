@@ -48,9 +48,9 @@ Les images MinIO et `mc` sont épinglées par empreinte dans
   environ 11 Gio. Entre deux lots, les scripts suppriment donc les volumes
   au niveau de Docker, hors API. N'utilisez jamais ces scripts sur un
   stockage réel.
-- **Durée de rétention.** La campagne a tourné avec la rétention par
-  défaut fixée dans `orchestrateur/provisionnement.py`, soit 15 jours
-  (`RETENTION_JOURS = 15`).
+- **Durée de rétention.** Le banc fixe une rétention par défaut d'un
+  jour (`RETENTION_JOURS` dans `orchestrateur/provisionnement.py`). La
+  campagne du mémoire a tourné avec une rétention de 15 jours.
 - **Scripts de lots écrits pour macOS.** `essais/lancer_lots_realiste.sh`
   utilise `caffeinate`, `df -g /System/Volumes/Data` et `fstrim` dans la
   machine virtuelle de Docker Desktop. Sur un autre système, ces lignes
