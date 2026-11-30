@@ -50,10 +50,7 @@ Les images MinIO et `mc` sont épinglées par empreinte dans
   stockage réel.
 - **Durée de rétention.** La campagne a tourné avec la rétention par
   défaut fixée dans `orchestrateur/provisionnement.py`, soit 15 jours
-  (`RETENTION_JOURS = 15`). Le banc de démonstration qui a servi aux
-  captures d'écran du mémoire (`essais/captures/banc_demo.sh`) la ramène à
-  1 jour. La durée de rétention n'influe pas sur les mesures, puisque la
-  plus longue exécution, sauvegarde comprise, a duré 725 s.
+  (`RETENTION_JOURS = 15`).
 - **Scripts de lots écrits pour macOS.** `essais/lancer_lots_realiste.sh`
   utilise `caffeinate`, `df -g /System/Volumes/Data` et `fstrim` dans la
   machine virtuelle de Docker Desktop. Sur un autre système, ces lignes
