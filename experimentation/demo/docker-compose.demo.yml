@@ -1,0 +1,13 @@
+# Surcharge pour la démonstration, utilisée par demo.sh sous le nom de projet
+# « banc-demo » : réseau et volumes propres à la démonstration, distincts de
+# ceux de la campagne, et remis à zéro à chaque lancement.
+# Les images de la victime et de l'orchestrateur sont celles déjà construites
+# pour la campagne (aucune reconstruction) ; l'orchestrateur reste en attente
+# au lieu de lancer la campagne de mesure, et demo.sh lui envoie les commandes
+# une à une.
+services:
+  victime:
+    image: experimentation-victime:latest
+  orchestrateur:
+    image: experimentation-orchestrateur:latest
+    command: ["sleep", "infinity"]

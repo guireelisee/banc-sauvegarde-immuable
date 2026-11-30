@@ -1,0 +1,56 @@
+services:
+  minio:
+    image: minio/minio:RELEASE.2025-09-07T16-13-09Z@sha256:14cea493d9a34af32f524e538b8346cf79f3321eff8e708c1e2960462bd8936e
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    volumes:
+      - minio_data:/data
+    networks:
+      - interne
+
+  victime:
+    build: ./victime
+    depends_on:
+      - minio
+    networks:
+      - interne
+    volumes:
+      - signal:/signal
+      - production_data:/data/production
+    environment:
+      MINIO_ENDPOINT: minio:9000
+      SAUVEGARDE_ACCESS_KEY: ${SAUVEGARDE_ACCESS_KEY}
+      SAUVEGARDE_SECRET_KEY: ${SAUVEGARDE_SECRET_KEY}
+    tty: true
+
+  orchestrateur:
+    build: ./orchestrateur
+    depends_on:
+      - minio
+      - victime
+    networks:
+      - interne
+    volumes:
+      - signal:/signal
+      - production_data:/data/production
+      - ./resultats:/resultats
+    environment:
+      MINIO_ENDPOINT: minio:9000
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      SAUVEGARDE_ACCESS_KEY: ${SAUVEGARDE_ACCESS_KEY}
+      SAUVEGARDE_SECRET_KEY: ${SAUVEGARDE_SECRET_KEY}
+      REPETITIONS: ${REPETITIONS:-3}
+      VOLUMES_TESTES: ${VOLUMES_TESTES:-}
+    tty: true
+
+networks:
+  interne:
+    internal: true
+
+volumes:
+  minio_data:
+  signal:
+  production_data:

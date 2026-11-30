@@ -1,0 +1,61 @@
+run_id,repetition,config,volume,suppression_objets,versions_donnees,versions_donnees_supprimees,versions_donnees_refusees,duree_sauvegarde_s,duree_attaque_s,duree_restauration_s,rto_secondes,rpo_secondes,rpo_fin_sauvegarde_s,taux_perte_donnees,integrite_verifiee,nb_fichiers,jeu_donnees,graine,lot
+realiste-4e7dea84,1,standard,100M,succes,0,0,0,0.33,3.007,,restauration impossible,,,1.0,False,438,realiste,2101,9
+realiste-4e7dea84,1,immuable,100M,succes,438,0,438,0.413,5.629,0.268,5.897,1.133,0.0,0.0,True,438,realiste,2101,9
+realiste-4e7dea84,1,standard,1G,succes,0,0,0,2.897,28.475,,restauration impossible,,,1.0,False,4245,realiste,2101,9
+realiste-4e7dea84,1,immuable,1G,succes,4245,0,4245,3.398,49.494,2.515,52.009,4.147,0.0,0.0,True,4245,realiste,2101,9
+realiste-4e7dea84,1,standard,10G,succes,0,0,0,34.087,307.927,,restauration impossible,,,1.0,False,42119,realiste,2101,9
+realiste-4e7dea84,1,immuable,10G,succes,42119,0,42119,58.457,585.099,50.408,635.507,58.227,0.004,0.0,True,42119,realiste,2101,9
+realiste-4e7dea84,2,standard,100M,succes,0,0,0,0.44,3.217,,restauration impossible,,,1.0,False,433,realiste,2102,9
+realiste-4e7dea84,2,immuable,100M,succes,433,0,433,0.342,5.42,0.268,5.689,0.996,0.0,0.0,True,433,realiste,2102,9
+realiste-4e7dea84,2,standard,1G,succes,0,0,0,3.529,29.26,,restauration impossible,,,1.0,False,4243,realiste,2102,9
+realiste-4e7dea84,2,immuable,1G,succes,4243,0,4243,4.112,51.507,2.733,54.24,4.163,0.0,0.0,True,4243,realiste,2102,9
+realiste-4e7dea84,2,standard,10G,succes,0,0,0,38.351,312.486,,restauration impossible,,,1.0,False,42075,realiste,2102,9
+realiste-4e7dea84,2,immuable,10G,succes,42075,0,42075,43.692,561.679,51.146,612.825,44.379,0.002,0.0,True,42075,realiste,2102,9
+realiste-4e7dea84,3,standard,100M,succes,0,0,0,0.409,3.208,,restauration impossible,,,1.0,False,409,realiste,2103,9
+realiste-4e7dea84,3,immuable,100M,succes,409,0,409,0.368,5.208,0.277,5.485,0.424,0.0,0.0,True,409,realiste,2103,9
+realiste-4e7dea84,3,standard,1G,succes,0,0,0,3.254,29.05,,restauration impossible,,,1.0,False,4221,realiste,2103,9
+realiste-4e7dea84,3,immuable,1G,succes,4221,0,4221,4.358,52.275,2.817,55.092,4.788,0.0,0.0,True,4221,realiste,2103,9
+realiste-4e7dea84,3,standard,10G,succes,0,0,0,38.747,315.261,,restauration impossible,,,1.0,False,42219,realiste,2103,9
+realiste-4e7dea84,3,immuable,10G,succes,42219,0,42219,50.195,555.127,56.763,611.89,50.747,0.006,0.0,True,42219,realiste,2103,9
+realiste-4e7dea84,4,standard,100M,succes,0,0,0,0.471,3.206,,restauration impossible,,,1.0,False,420,realiste,2104,9
+realiste-4e7dea84,4,immuable,100M,succes,420,0,420,0.338,5.206,0.235,5.44,0.719,0.0,0.0,True,420,realiste,2104,9
+realiste-4e7dea84,4,standard,1G,succes,0,0,0,3.433,29.69,,restauration impossible,,,1.0,False,4178,realiste,2104,9
+realiste-4e7dea84,4,immuable,1G,succes,4178,0,4178,4.012,50.066,2.794,52.86,3.878,0.0,0.0,True,4178,realiste,2104,9
+realiste-4e7dea84,4,standard,10G,succes,0,0,0,37.713,316.016,,restauration impossible,,,1.0,False,41959,realiste,2104,9
+realiste-4e7dea84,4,immuable,10G,succes,41959,0,41959,45.457,615.185,56.621,671.806,45.072,0.001,0.0,True,41959,realiste,2104,9
+realiste-4e7dea84,5,standard,100M,succes,0,0,0,0.561,3.205,,restauration impossible,,,1.0,False,424,realiste,2105,9
+realiste-4e7dea84,5,immuable,100M,succes,424,0,424,0.531,5.407,0.275,5.682,0.822,0.0,0.0,True,424,realiste,2105,9
+realiste-4e7dea84,5,standard,1G,succes,0,0,0,3.451,30.265,,restauration impossible,,,1.0,False,4249,realiste,2105,9
+realiste-4e7dea84,5,immuable,1G,succes,4251,0,4251,4.726,51.275,3.089,54.364,4.738,0.0,0.0,True,4251,realiste,2105,9
+realiste-4e7dea84,5,standard,10G,succes,0,0,0,37.874,314.972,,restauration impossible,,,1.0,False,41966,realiste,2105,9
+realiste-4e7dea84,5,immuable,10G,succes,41966,0,41966,58.161,604.621,57.038,661.658,58.597,0.005,0.0,True,41966,realiste,2105,9
+realiste-4e7dea84,6,standard,100M,succes,0,0,0,0.447,3.206,,restauration impossible,,,1.0,False,423,realiste,2106,9
+realiste-4e7dea84,6,immuable,100M,succes,423,0,423,0.341,5.41,0.25,5.66,0.53,0.0,0.0,True,423,realiste,2106,9
+realiste-4e7dea84,6,standard,1G,succes,0,0,0,3.5,30.076,,restauration impossible,,,1.0,False,4233,realiste,2106,9
+realiste-4e7dea84,6,immuable,1G,succes,4233,0,4233,4.298,53.675,2.974,56.65,3.96,0.0,0.0,True,4233,realiste,2106,9
+realiste-4e7dea84,6,standard,10G,succes,0,0,0,38.058,316.891,,restauration impossible,,,1.0,False,42209,realiste,2106,9
+realiste-4e7dea84,6,immuable,10G,succes,42208,0,42208,46.246,563.467,53.659,617.126,46.121,0.005,0.0,True,42208,realiste,2106,9
+realiste-4e7dea84,7,standard,100M,succes,0,0,0,0.706,3.204,,restauration impossible,,,1.0,False,433,realiste,2107,9
+realiste-4e7dea84,7,immuable,100M,succes,433,0,433,0.603,6.211,0.295,6.506,0.623,0.0,0.0,True,433,realiste,2107,9
+realiste-4e7dea84,7,standard,1G,succes,0,0,0,3.482,30.25,,restauration impossible,,,1.0,False,4242,realiste,2107,9
+realiste-4e7dea84,7,immuable,1G,succes,4242,0,4242,4.212,53.062,2.758,55.82,4.626,0.0,0.0,True,4242,realiste,2107,9
+realiste-4e7dea84,7,standard,10G,succes,0,0,0,41.377,313.214,,restauration impossible,,,1.0,False,42236,realiste,2107,9
+realiste-4e7dea84,7,immuable,10G,succes,42236,0,42236,47.61,607.413,53.388,660.802,47.994,0.001,0.0,True,42236,realiste,2107,9
+realiste-4e7dea84,8,standard,100M,succes,0,0,0,0.771,3.204,,restauration impossible,,,1.0,False,402,realiste,2108,9
+realiste-4e7dea84,8,immuable,100M,succes,402,0,402,0.637,5.606,0.253,5.859,1.173,0.0,0.0,True,402,realiste,2108,9
+realiste-4e7dea84,8,standard,1G,succes,0,0,0,3.428,30.649,,restauration impossible,,,1.0,False,4243,realiste,2108,9
+realiste-4e7dea84,8,immuable,1G,succes,4243,0,4243,4.109,52.862,3.453,56.315,4.391,0.0,0.0,True,4243,realiste,2108,9
+realiste-4e7dea84,8,standard,10G,succes,0,0,0,39.691,316.65,,restauration impossible,,,1.0,False,42175,realiste,2108,9
+realiste-4e7dea84,8,immuable,10G,succes,42175,0,42175,50.375,559.523,58.047,617.57,49.998,0.001,0.0,True,42175,realiste,2108,9
+realiste-4e7dea84,9,standard,100M,succes,0,0,0,0.842,3.204,,restauration impossible,,,1.0,False,421,realiste,2109,9
+realiste-4e7dea84,9,immuable,100M,succes,421,0,421,0.506,6.01,0.28,6.29,0.495,0.0,0.0,True,421,realiste,2109,9
+realiste-4e7dea84,9,standard,1G,succes,0,0,0,3.425,30.661,,restauration impossible,,,1.0,False,4231,realiste,2109,9
+realiste-4e7dea84,9,immuable,1G,succes,4231,0,4231,4.111,51.67,3.227,54.898,4.711,0.0,0.0,True,4231,realiste,2109,9
+realiste-4e7dea84,9,standard,10G,succes,0,0,0,41.272,318.261,,restauration impossible,,,1.0,False,42167,realiste,2109,9
+realiste-4e7dea84,9,immuable,10G,succes,42166,0,42166,49.54,561.7,69.912,631.612,49.219,0.0,0.0,True,42166,realiste,2109,9
+realiste-4e7dea84,10,standard,100M,succes,0,0,0,0.639,3.412,,restauration impossible,,,1.0,False,417,realiste,2110,9
+realiste-4e7dea84,10,immuable,100M,succes,417,0,417,0.677,6.008,0.248,6.256,1.337,0.0,0.0,True,417,realiste,2110,9
+realiste-4e7dea84,10,standard,1G,succes,0,0,0,3.373,29.25,,restauration impossible,,,1.0,False,4194,realiste,2110,9
+realiste-4e7dea84,10,immuable,1G,succes,4194,0,4194,4.078,52.27,2.681,54.95,4.007,0.0,0.0,True,4194,realiste,2110,9
+realiste-4e7dea84,10,standard,10G,succes,0,0,0,39.293,314.817,,restauration impossible,,,1.0,False,42134,realiste,2110,9
+realiste-4e7dea84,10,immuable,10G,succes,42131,0,42131,48.921,587.01,75.128,662.138,48.543,0.002,0.0,True,42131,realiste,2110,9

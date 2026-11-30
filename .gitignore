@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+experimentation/resultats/synthese_campagne.csv

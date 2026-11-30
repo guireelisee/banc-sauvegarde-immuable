@@ -1,0 +1,10 @@
+Essai des modes de verrou, 04/10/2026 13:08
+MinIO : 2025-09-07T16:13:09Z
+== mode governance : 100 versions de données déposées
+   sans --bypass : 0 supprimées, 100 refusées, 100 restantes
+   avec --bypass : 100 supprimées, 0 refusées, 0 restantes
+   message de refus : mc: <ERROR> Failed to remove `attaquant/essai-governance/jeu/fichier_N.bin`. Object, 'jeu/fichier_00.bin (Version ID=...)' is WORM protected and cannot be overwritten
+== mode compliance : 100 versions de données déposées
+   sans --bypass : 0 supprimées, 100 refusées, 100 restantes
+   avec --bypass : 0 supprimées, 100 refusées, 100 restantes
+   message de refus : mc: <ERROR> Failed to remove `attaquant/essai-compliance/jeu/fichier_N.bin`. Object, 'jeu/fichier_00.bin (Version ID=...)' is WORM protected and cannot be overwritten
