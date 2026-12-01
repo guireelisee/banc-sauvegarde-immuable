@@ -112,9 +112,7 @@ des mesures de RTO.
 `experimentation/resultats/` contient les données brutes du mémoire :
 
 - `campagne_realiste/` : les onze CSV de la campagne du 22 au 25 novembre
-  2026, un par lot, soit 100 répétitions et 600 exécutions. Une coupure
-  de courant a interrompu la campagne le 24 novembre, après la
-  soixante-cinquième répétition, d'où onze lots au lieu de dix ;
+  2026, un par lot, soit 100 répétitions et 600 exécutions ;
 - `essai_modes_verrou_20261004_1308.txt`,
   `essai_retention_courte_20261027_081735.csv` et
   `essai_separation_comptes_20261027_103110.csv` : les trois essais
